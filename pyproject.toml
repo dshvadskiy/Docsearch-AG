@@ -1,0 +1,11 @@
+[project]
+name = "docsearch-ag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chainlit>=2.3.0",
+    "google-generativeai>=0.8.3",
+    "python-dotenv>=1.0.1",
+]
