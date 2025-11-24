@@ -13,3 +13,4 @@ wheels/
 .files
 eval_results
 uv.lock
+.deepeval

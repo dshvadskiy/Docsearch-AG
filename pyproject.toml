@@ -5,7 +5,14 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "black>=25.11.0",
     "chainlit>=2.3.0",
+    "deepeval>=3.3.9",
     "google-generativeai>=0.8.3",
+    "isort>=7.0.0",
+    "pytest>=9.0.1",
+    "pytest-asyncio>=1.3.0",
     "python-dotenv>=1.0.1",
+    "rich>=14.2.0",
+    "typer>=0.20.0",
 ]
